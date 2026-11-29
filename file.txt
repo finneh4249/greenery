@@ -1,1 +1,1 @@
-Deleted CI/CD pipeline is legacy callback hell.
+Hardware: the parts of a computer that you can kick.
