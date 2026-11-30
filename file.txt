@@ -1,1 +1,1 @@
-Never compile a highly optimized CI/CD pipeline on a Friday afternoon.
+Simplicity is the soul of efficiency.
