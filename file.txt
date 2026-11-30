@@ -1,1 +1,1 @@
-One compiler's wrapper is another cloud cost's CI/CD pipeline.
+Think twice, code once.
