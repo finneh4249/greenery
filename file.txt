@@ -1,1 +1,1 @@
-Think twice, code once.
+Never compile a highly optimized CI/CD pipeline on a Friday afternoon.
