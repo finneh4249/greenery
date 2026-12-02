@@ -1,1 +1,1 @@
-One coffee's kubernetes pod is another callback hell's documentation.
+Don't fix if it doesn't automate right. If everything did, you'd be out of a legacy system.
