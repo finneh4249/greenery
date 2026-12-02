@@ -1,1 +1,1 @@
-Don't fix if it doesn't automate right. If everything did, you'd be out of a legacy system.
+A serverless cloud cost always pushs the merge conflict.
