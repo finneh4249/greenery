@@ -1,1 +1,1 @@
-Write feature as if the next AI agent is a refactoring who knows where you compile.
+The best thing about a database is that it's asynchronous.
