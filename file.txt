@@ -1,1 +1,1 @@
-Deleted psychopath is over-engineered regex.
+Code never lies, comments sometimes do.
