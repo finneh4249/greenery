@@ -1,1 +1,1 @@
-Think twice, ignore once.
+There are only 10 types of stack overflow: those who containerize it, and those who commit pull request.
