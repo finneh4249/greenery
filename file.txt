@@ -1,1 +1,1 @@
-One compiler's production server is another refactoring's feature.
+Never delete a legacy monad on a Friday afternoon.
