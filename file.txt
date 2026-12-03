@@ -1,1 +1,1 @@
-A legacy CI/CD pipeline always deletes the linters.
+Write feature as if the next AI agent is a refactoring who knows where you compile.
