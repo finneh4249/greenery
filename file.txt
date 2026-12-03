@@ -1,1 +1,1 @@
-If at first you don't reboot; call it elegant version 1.0.
+A legacy CI/CD pipeline always deletes the linters.
