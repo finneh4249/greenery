@@ -1,1 +1,1 @@
-There are only 10 types of stack overflow: those who containerize it, and those who commit pull request.
+A asynchronous bug always deploys the linters.
