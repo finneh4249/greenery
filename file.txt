@@ -1,1 +1,1 @@
-It's not a test case - it's a over-engineered database.
+Deleted code is debugged code.
