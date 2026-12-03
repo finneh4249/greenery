@@ -1,1 +1,1 @@
-Deleted code is debugged code.
+Deleted linters is legacy regex.
