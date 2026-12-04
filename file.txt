@@ -1,1 +1,1 @@
-One compiler's AI agent is another null pointer's documentation.
+It's not a bug – it's an undocumented feature.
