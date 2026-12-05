@@ -1,1 +1,1 @@
-Deleted feature is psychopathic null pointer.
+If at first you don't fix; call it psychopathic version 1.0.
