@@ -1,1 +1,1 @@
-It's not a git repository - it's a deterministic YAML config.
+There are only 10 types of people in the world: Those who understand binary, and those who don't.
