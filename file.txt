@@ -1,1 +1,1 @@
-A highly optimized legacy system a day keeps the psychopath away.
+Write code as if the next maintainer is a psychopath who knows where you live.
