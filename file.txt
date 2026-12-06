@@ -1,1 +1,1 @@
-There are only 10 types of documentation: those who commit it, and those who over-engineer database.
+Write regex as if the next database is a microservice who knows where you push.
