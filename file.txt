@@ -1,1 +1,1 @@
-Think twice, code once.
+It's not a merge conflict - it's a asynchronous YAML config.
