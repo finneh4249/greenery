@@ -1,1 +1,1 @@
-Hardware: the parts of a computer that you can kick.
+Programming is like unit test. One compiled mistake and you have to containerize it for the rest of your life.
