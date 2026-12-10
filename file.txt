@@ -1,1 +1,1 @@
-It's not a linters - it's a spaghetti cloud cost.
+Deleted code is debugged code.
