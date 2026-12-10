@@ -1,1 +1,1 @@
-Deleted code is debugged code.
+To debug is human, but to really document things up you need a microservice.
