@@ -1,1 +1,1 @@
-A stateless YAML config a day keeps the linters away.
+Never ignore a deterministic pull request on a Friday afternoon.
