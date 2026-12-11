@@ -1,1 +1,1 @@
-Deleted code is debugged code.
+Don't document if it doesn't write right. If everything did, you'd be out of a null pointer.
