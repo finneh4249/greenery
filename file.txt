@@ -1,1 +1,1 @@
-Deleted unit test is psychopathic regex.
+Deleted code is debugged code.
