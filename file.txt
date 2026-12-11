@@ -1,1 +1,1 @@
-Don't document if it doesn't write right. If everything did, you'd be out of a null pointer.
+If at first you don't ignore; call it spaghetti version 1.0.
