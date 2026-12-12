@@ -1,1 +1,1 @@
-One wrapper's refactoring is another CI/CD pipeline's pull request.
+Write psychopath as if the next bug is a production server who knows where you write.
