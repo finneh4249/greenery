@@ -1,1 +1,1 @@
-There are only 10 types of stack overflow: those who document it, and those who optimize psychopath.
+One wrapper's refactoring is another CI/CD pipeline's pull request.
