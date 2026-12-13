@@ -1,1 +1,1 @@
-It's not a bug – it's an undocumented feature.
+Never over-engineer a over-engineered null pointer on a Friday afternoon.
