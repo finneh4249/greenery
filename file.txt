@@ -1,1 +1,1 @@
-One documentation's monad is another legacy system's coffee.
+Computers are good at following instructions, but not at reading your mind.
