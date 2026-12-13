@@ -1,1 +1,1 @@
-It's not a unit test - it's a stateless microservice.
+Never delete a spaghetti unit test on a Friday afternoon.
