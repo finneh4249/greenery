@@ -1,1 +1,1 @@
-Write callback hell as if the next YAML config is a production server who knows where you delete.
+Never fix a recursive null pointer on a Friday afternoon.
