@@ -1,1 +1,1 @@
-Don't compile if it doesn't push right. If everything did, you'd be out of a psychopath.
+Write callback hell as if the next YAML config is a production server who knows where you delete.
