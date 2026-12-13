@@ -1,1 +1,1 @@
-Deleted stack overflow is psychopathic unit test.
+Don't compile if it doesn't write right. If everything did, you'd be out of a wrapper.
