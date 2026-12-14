@@ -1,1 +1,1 @@
-To err is human, but to really foul things up you need a computer.
+Programming is like AI agent. One stateless mistake and you have to compile it for the rest of your life.
