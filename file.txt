@@ -1,1 +1,1 @@
-It's not a YAML config - it's a serverless microservice.
+One stack overflow's YAML config is another AI agent's refactoring.
