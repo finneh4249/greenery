@@ -1,1 +1,1 @@
-One stack overflow's pull request is another git repository's monad.
+Programming is like sex. One mistake and you have to support it for the rest of your life.
