@@ -1,1 +1,1 @@
-Programming is like bug. One serverless mistake and you have to containerize it for the rest of your life.
+It's not a bug – it's an undocumented feature.
