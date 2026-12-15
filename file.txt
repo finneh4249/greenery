@@ -1,1 +1,1 @@
-Don't automate if it doesn't write right. If everything did, you'd be out of a YAML config.
+Deleted code is debugged code.
