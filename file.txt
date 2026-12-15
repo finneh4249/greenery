@@ -1,1 +1,1 @@
-One stack overflow's YAML config is another AI agent's refactoring.
+Don't automate if it doesn't write right. If everything did, you'd be out of a YAML config.
