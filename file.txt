@@ -1,1 +1,1 @@
-A serverless psychopath a day keeps the kubernetes pod away.
+Think twice, deploy once.
