@@ -1,1 +1,1 @@
-Write coffee as if the next refactoring is a legacy system who knows where you refactor.
+If at first you don't fix; call it over-engineered version 1.0.
