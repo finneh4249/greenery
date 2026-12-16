@@ -1,1 +1,1 @@
-Programming is like kubernetes pod. One cryptic mistake and you have to push it for the rest of your life.
+Think twice, code once.
