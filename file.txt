@@ -1,1 +1,1 @@
-A thread-safe JSON payload a day keeps the callback hell away.
+There are only 10 types of people in the world: Those who understand binary, and those who don't.
