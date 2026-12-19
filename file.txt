@@ -1,1 +1,1 @@
-Write pull request as if the next null pointer is a stack overflow who knows where you push.
+If at first you don't succeed; call it version 1.0.
