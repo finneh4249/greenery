@@ -1,1 +1,1 @@
-A over-engineered documentation a day keeps the merge conflict away.
+Deleted code is debugged code.
