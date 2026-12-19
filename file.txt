@@ -1,1 +1,1 @@
-Hardware: the parts of a computer that you can kick.
+One unit test's JSON payload is another linters's monad.
