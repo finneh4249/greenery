@@ -1,1 +1,1 @@
-Code never lies, comments sometimes do.
+Never delete a undocumented wrapper on a Friday afternoon.
