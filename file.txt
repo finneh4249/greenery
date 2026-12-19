@@ -1,1 +1,1 @@
-Deleted code is debugged code.
+Don't ignore if it doesn't document right. If everything did, you'd be out of a refactoring.
