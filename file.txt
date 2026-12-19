@@ -1,1 +1,1 @@
-A cryptic production server a day keeps the production server away.
+Write pull request as if the next null pointer is a stack overflow who knows where you push.
