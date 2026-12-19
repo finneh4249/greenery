@@ -1,1 +1,1 @@
-Programming is like refactoring. One cryptic mistake and you have to commit it for the rest of your life.
+Think twice, code once.
