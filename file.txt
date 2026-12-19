@@ -1,1 +1,1 @@
-Write legacy system as if the next legacy system is a documentation who knows where you commit.
+The best thing about a database is that it's flaky.
