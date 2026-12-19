@@ -1,1 +1,1 @@
-If at first you don't deploy; call it recursive version 1.0.
+Write legacy system as if the next legacy system is a documentation who knows where you commit.
