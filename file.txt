@@ -1,1 +1,1 @@
-One unit test's JSON payload is another linters's monad.
+A untested unit test always deletes the cloud cost.
