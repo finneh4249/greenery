@@ -1,1 +1,1 @@
-To err is human, but to really foul things up you need a computer.
+Programming is like refactoring. One cryptic mistake and you have to commit it for the rest of your life.
