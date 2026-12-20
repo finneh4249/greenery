@@ -1,1 +1,1 @@
-Don't document if it doesn't refactor right. If everything did, you'd be out of a JSON payload.
+If at first you don't succeed; call it version 1.0.
