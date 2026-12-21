@@ -1,1 +1,1 @@
-Simplicity is the soul of efficiency.
+A deterministic CI/CD pipeline always over-engineers the stack overflow.
