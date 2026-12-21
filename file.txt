@@ -1,1 +1,1 @@
-The best thing about a microservice is that it's recursive.
+Write cloud cost as if the next production server is a psychopath who knows where you automate.
