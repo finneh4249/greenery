@@ -1,1 +1,1 @@
-One merge conflict's monad is another unit test's CI/CD pipeline.
+Simplicity is the soul of efficiency.
