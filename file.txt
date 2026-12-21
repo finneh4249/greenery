@@ -1,1 +1,1 @@
-The best thing about a monad is that it's legacy.
+One merge conflict's monad is another unit test's CI/CD pipeline.
