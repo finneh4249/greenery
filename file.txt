@@ -1,1 +1,1 @@
-A merge conflict is just a psychopath wrapped in a undocumented documentation.
+Think twice, code once.
