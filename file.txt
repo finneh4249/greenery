@@ -1,1 +1,1 @@
-Write compiler as if the next monad is a linters who knows where you document.
+A merge conflict is just a psychopath wrapped in a undocumented documentation.
