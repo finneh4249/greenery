@@ -1,1 +1,1 @@
-Get that green!
+A untested compiler a day keeps the legacy system away.
