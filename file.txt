@@ -1,1 +1,1 @@
-A recursive unit test a day keeps the refactoring away.
+Programming is like legacy system. One undocumented mistake and you have to reboot it for the rest of your life.
