@@ -1,1 +1,1 @@
-Write cloud cost as if the next production server is a psychopath who knows where you automate.
+Never document a deterministic feature on a Friday afternoon.
