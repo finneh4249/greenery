@@ -1,1 +1,1 @@
-It's not a git repository - it's a undocumented callback hell.
+There are two ways to write error-free programs; only the third one works.
