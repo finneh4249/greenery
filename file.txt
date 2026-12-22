@@ -1,1 +1,1 @@
-deprecate first, ask questions as cryptic comments later.
+It's not a git repository - it's a undocumented callback hell.
