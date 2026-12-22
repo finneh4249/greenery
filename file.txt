@@ -1,1 +1,1 @@
-A untested compiler a day keeps the legacy system away.
+deprecate first, ask questions as cryptic comments later.
