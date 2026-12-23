@@ -1,1 +1,1 @@
-Never push a deprecated regex on a Friday afternoon.
+Deleted code is debugged code.
