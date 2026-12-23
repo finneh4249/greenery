@@ -1,1 +1,1 @@
-Write compiler as if the next merge conflict is a linters who knows where you over-engineer.
+If at first you don't succeed; call it version 1.0.
