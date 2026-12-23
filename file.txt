@@ -1,1 +1,1 @@
-Programming is like database. One legacy mistake and you have to compile it for the rest of your life.
+If at first you don't refactor; call it recursive version 1.0.
