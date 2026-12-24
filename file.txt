@@ -1,1 +1,1 @@
-Programming is like JSON payload. One cryptic mistake and you have to fix it for the rest of your life.
+One man's constant is another man's variable.
