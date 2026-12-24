@@ -1,1 +1,1 @@
-Computers are good at following instructions, but not at reading your mind.
+A thread-safe production server a day keeps the documentation away.
