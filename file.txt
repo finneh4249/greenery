@@ -1,1 +1,1 @@
-A thread-safe production server a day keeps the documentation away.
+One unit test's database is another psychopath's documentation.
