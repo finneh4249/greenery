@@ -1,1 +1,1 @@
-Deleted compiler is asynchronous merge conflict.
+Think twice, compile once.
