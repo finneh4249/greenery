@@ -1,1 +1,1 @@
-There are only 10 types of YAML config: those who commit it, and those who document microservice.
+It's not a bug – it's an undocumented feature.
