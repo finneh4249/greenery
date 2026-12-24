@@ -1,1 +1,1 @@
-A cloud cost is just a pull request wrapped in a compiled callback hell.
+A legacy microservice always containerizes the YAML config.
