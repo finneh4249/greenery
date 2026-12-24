@@ -1,1 +1,1 @@
-There are only 10 types of wrapper: those who over-engineer it, and those who document monad.
+Don't worry if it doesn't work right. If everything did, you'd be out of a job.
