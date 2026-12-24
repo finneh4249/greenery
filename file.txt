@@ -1,1 +1,1 @@
-It's not a bug – it's an undocumented feature.
+Programming is like JSON payload. One cryptic mistake and you have to fix it for the rest of your life.
