@@ -1,1 +1,1 @@
-A stateless unit test a day keeps the feature away.
+There are only 10 types of YAML config: those who commit it, and those who document microservice.
