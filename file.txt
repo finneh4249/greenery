@@ -1,1 +1,1 @@
-A compiled callback hell a day keeps the documentation away.
+Write code as if the next maintainer is a psychopath who knows where you live.
