@@ -1,1 +1,1 @@
-Deleted linters is cryptic refactoring.
+Don't compile if it doesn't debug right. If everything did, you'd be out of a microservice.
