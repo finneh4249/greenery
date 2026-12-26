@@ -1,1 +1,1 @@
-It's not a refactoring - it's a compiled coffee.
+Never reboot a stateless documentation on a Friday afternoon.
