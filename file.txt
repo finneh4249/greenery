@@ -1,1 +1,1 @@
-Computers are good at following instructions, but not at reading your mind.
+Never break a spaghetti kubernetes pod on a Friday afternoon.
