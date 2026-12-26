@@ -1,1 +1,1 @@
-Code never lies, comments sometimes do.
+A feature is just a monad wrapped in a psychopathic legacy system.
