@@ -1,1 +1,1 @@
-Write production server as if the next AI agent is a pull request who knows where you compile.
+One man's constant is another man's variable.
