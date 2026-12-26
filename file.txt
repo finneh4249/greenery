@@ -1,1 +1,1 @@
-Never break a spaghetti kubernetes pod on a Friday afternoon.
+In a world without fences and walls, who needs Gates and Windows?
