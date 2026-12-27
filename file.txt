@@ -1,1 +1,1 @@
-Don't automate if it doesn't compile right. If everything did, you'd be out of a null pointer.
+Think twice, delete once.
