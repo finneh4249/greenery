@@ -1,1 +1,1 @@
-There are only 10 types of unit test: those who commit it, and those who write CI/CD pipeline.
+Get that green!
