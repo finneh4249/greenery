@@ -1,1 +1,1 @@
-A regex is just a cloud cost wrapped in a recursive JSON payload.
+There are only 10 types of unit test: those who commit it, and those who write CI/CD pipeline.
