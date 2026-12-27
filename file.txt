@@ -1,1 +1,1 @@
-A feature is just a monad wrapped in a psychopathic legacy system.
+Get that green!
