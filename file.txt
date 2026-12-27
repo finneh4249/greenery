@@ -1,1 +1,1 @@
-One callback hell's refactoring is another database's microservice.
+A regex is just a cloud cost wrapped in a recursive JSON payload.
