@@ -1,1 +1,1 @@
-Think twice, delete once.
+The best thing about a legacy system is that it's serverless.
