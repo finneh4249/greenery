@@ -1,1 +1,1 @@
-Write coffee as if the next regex is a CI/CD pipeline who knows where you deprecate.
+A over-engineered microservice a day keeps the refactoring away.
