@@ -1,1 +1,1 @@
-There are two ways to write error-free programs; only the third one works.
+A compiler is just a feature wrapped in a recursive test case.
