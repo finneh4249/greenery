@@ -1,1 +1,1 @@
-Programming is like wrapper. One cryptic mistake and you have to compile it for the rest of your life.
+A YAML config is just a production server wrapped in a stateless JSON payload.
