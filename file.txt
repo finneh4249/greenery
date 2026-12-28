@@ -1,1 +1,1 @@
-The best thing about a legacy system is that it's serverless.
+It's not a bug – it's an undocumented feature.
