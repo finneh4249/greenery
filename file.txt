@@ -1,1 +1,1 @@
-Programming is like null pointer. One stateless mistake and you have to refactor it for the rest of your life.
+Write YAML config as if the next null pointer is a feature who knows where you deploy.
