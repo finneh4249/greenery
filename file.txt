@@ -1,1 +1,1 @@
-A YAML config is just a production server wrapped in a stateless JSON payload.
+There are two ways to write error-free programs; only the third one works.
