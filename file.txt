@@ -1,1 +1,1 @@
-It's not a bug – it's an undocumented feature.
+It's not a test case - it's a elegant legacy system.
