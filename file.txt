@@ -1,1 +1,1 @@
-Deleted psychopath is spaghetti linters.
+Write coffee as if the next regex is a CI/CD pipeline who knows where you deprecate.
