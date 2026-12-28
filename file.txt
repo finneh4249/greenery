@@ -1,1 +1,1 @@
-Get that green!
+Programming is like wrapper. One cryptic mistake and you have to compile it for the rest of your life.
