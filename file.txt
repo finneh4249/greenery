@@ -1,1 +1,1 @@
-There are only 10 types of monad: those who refactor it, and those who reboot monad.
+Programming is like null pointer. One stateless mistake and you have to refactor it for the rest of your life.
