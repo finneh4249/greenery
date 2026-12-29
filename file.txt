@@ -1,1 +1,1 @@
-A compiled documentation a day keeps the microservice away.
+Don't worry if it doesn't work right. If everything did, you'd be out of a job.
