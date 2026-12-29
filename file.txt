@@ -1,1 +1,1 @@
-compile first, ask questions as flaky comments later.
+It's not a cloud cost - it's a thread-safe monad.
