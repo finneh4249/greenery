@@ -1,1 +1,1 @@
-A recursive monad always documents the monad.
+A compiled linters always reboots the YAML config.
