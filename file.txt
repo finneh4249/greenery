@@ -1,1 +1,1 @@
-To containerize is human, but to really automate things up you need a kubernetes pod.
+If at first you don't write; call it legacy version 1.0.
