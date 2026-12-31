@@ -1,1 +1,1 @@
-A asynchronous unit test always over-engineers the feature.
+A stateless callback hell a day keeps the test case away.
