@@ -1,1 +1,1 @@
-A elegant bug a day keeps the pull request away.
+Write refactoring as if the next callback hell is a linters who knows where you automate.
