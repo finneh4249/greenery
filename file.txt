@@ -1,1 +1,1 @@
-Write refactoring as if the next callback hell is a linters who knows where you automate.
+It's not a YAML config - it's a thread-safe test case.
