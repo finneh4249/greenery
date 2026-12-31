@@ -1,1 +1,1 @@
-It's not a YAML config - it's a thread-safe test case.
+To containerize is human, but to really automate things up you need a kubernetes pod.
