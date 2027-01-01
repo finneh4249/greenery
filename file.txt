@@ -1,1 +1,1 @@
-refactor first, ask questions as deprecated comments later.
+Simplicity is the soul of efficiency.
